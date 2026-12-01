@@ -1,19 +1,19 @@
 {
- "updated": "2026-11-30T20:39:58Z",
+ "updated": "2026-12-01T09:30:42Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
   "team": "Utah Mammoth",
   "division": "Central",
-  "gp": 28,
-  "w": 14,
+  "gp": 29,
+  "w": 15,
   "l": 11,
   "otl": 3,
-  "pts": 31,
-  "div_rank": 7,
-  "league_rank": 17,
-  "streak": "L1",
-  "l10": "4-4-2"
+  "pts": 33,
+  "div_rank": 5,
+  "league_rank": 14,
+  "streak": "W1",
+  "l10": "5-3-2"
  },
  "division": [
   {
@@ -45,20 +45,6 @@
    "l10": "7-1-2"
   },
   {
-   "abbrev": "NSH",
-   "team": "Nashville Predators",
-   "division": "Central",
-   "gp": 26,
-   "w": 14,
-   "l": 6,
-   "otl": 6,
-   "pts": 34,
-   "div_rank": 3,
-   "league_rank": 9,
-   "streak": "W1",
-   "l10": "7-2-1"
-  },
-  {
    "abbrev": "DAL",
    "team": "Dallas Stars",
    "division": "Central",
@@ -67,24 +53,52 @@
    "l": 8,
    "otl": 2,
    "pts": 34,
-   "div_rank": 4,
-   "league_rank": 10,
+   "div_rank": 3,
+   "league_rank": 9,
    "streak": "W1",
    "l10": "7-3-0"
+  },
+  {
+   "abbrev": "NSH",
+   "team": "Nashville Predators",
+   "division": "Central",
+   "gp": 27,
+   "w": 14,
+   "l": 7,
+   "otl": 6,
+   "pts": 34,
+   "div_rank": 4,
+   "league_rank": 10,
+   "streak": "L1",
+   "l10": "6-3-1"
+  },
+  {
+   "abbrev": "UTA",
+   "team": "Utah Mammoth",
+   "division": "Central",
+   "gp": 29,
+   "w": 15,
+   "l": 11,
+   "otl": 3,
+   "pts": 33,
+   "div_rank": 5,
+   "league_rank": 14,
+   "streak": "W1",
+   "l10": "5-3-2"
   },
   {
    "abbrev": "WPG",
    "team": "Winnipeg Jets",
    "division": "Central",
-   "gp": 28,
+   "gp": 29,
    "w": 14,
-   "l": 10,
+   "l": 11,
    "otl": 4,
    "pts": 32,
-   "div_rank": 5,
-   "league_rank": 14,
-   "streak": "L1",
-   "l10": "7-2-1"
+   "div_rank": 6,
+   "league_rank": 15,
+   "streak": "L2",
+   "l10": "6-3-1"
   },
   {
    "abbrev": "STL",
@@ -95,38 +109,24 @@
    "l": 10,
    "otl": 3,
    "pts": 31,
-   "div_rank": 6,
-   "league_rank": 16,
-   "streak": "L1",
-   "l10": "7-2-1"
-  },
-  {
-   "abbrev": "UTA",
-   "team": "Utah Mammoth",
-   "division": "Central",
-   "gp": 28,
-   "w": 14,
-   "l": 11,
-   "otl": 3,
-   "pts": 31,
    "div_rank": 7,
    "league_rank": 17,
    "streak": "L1",
-   "l10": "4-4-2"
+   "l10": "7-2-1"
   },
   {
    "abbrev": "CHI",
    "team": "Chicago Blackhawks",
    "division": "Central",
-   "gp": 27,
-   "w": 11,
+   "gp": 28,
+   "w": 12,
    "l": 14,
    "otl": 2,
-   "pts": 24,
+   "pts": 26,
    "div_rank": 8,
-   "league_rank": 25,
-   "streak": "W5",
-   "l10": "7-2-1"
+   "league_rank": 21,
+   "streak": "W6",
+   "l10": "8-1-1"
   }
  ],
  "games": [
@@ -619,7 +619,11 @@
    "opponent": "Montr\u00e9al Canadiens",
    "opponent_abbrev": "MTL",
    "venue": "Delta Center",
-   "state": "scheduled"
+   "state": "final",
+   "us": 1,
+   "them": 0,
+   "ending": "OT",
+   "result": "W"
   },
   {
    "id": 2026020447,
