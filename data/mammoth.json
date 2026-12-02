@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:50:47Z",
+ "updated": "2026-12-02T09:29:45Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -20,42 +20,42 @@
    "abbrev": "MIN",
    "team": "Minnesota Wild",
    "division": "Central",
-   "gp": 29,
-   "w": 18,
+   "gp": 30,
+   "w": 19,
    "l": 5,
    "otl": 6,
-   "pts": 42,
+   "pts": 44,
    "div_rank": 1,
    "league_rank": 2,
-   "streak": "L1",
+   "streak": "W1",
    "l10": "6-2-2"
   },
   {
    "abbrev": "COL",
    "team": "Colorado Avalanche",
    "division": "Central",
-   "gp": 26,
-   "w": 16,
+   "gp": 27,
+   "w": 17,
    "l": 7,
    "otl": 3,
-   "pts": 35,
+   "pts": 37,
    "div_rank": 2,
    "league_rank": 7,
-   "streak": "W4",
-   "l10": "7-1-2"
+   "streak": "W5",
+   "l10": "8-1-1"
   },
   {
    "abbrev": "DAL",
    "team": "Dallas Stars",
    "division": "Central",
-   "gp": 26,
-   "w": 16,
+   "gp": 27,
+   "w": 17,
    "l": 8,
    "otl": 2,
-   "pts": 34,
+   "pts": 36,
    "div_rank": 3,
-   "league_rank": 9,
-   "streak": "W1",
+   "league_rank": 8,
+   "streak": "W2",
    "l10": "7-3-0"
   },
   {
@@ -68,7 +68,7 @@
    "otl": 6,
    "pts": 34,
    "div_rank": 4,
-   "league_rank": 10,
+   "league_rank": 11,
    "streak": "L1",
    "l10": "6-3-1"
   },
@@ -110,7 +110,7 @@
    "otl": 3,
    "pts": 31,
    "div_rank": 7,
-   "league_rank": 17,
+   "league_rank": 16,
    "streak": "L1",
    "l10": "7-2-1"
   },
@@ -124,7 +124,7 @@
    "otl": 2,
    "pts": 26,
    "div_rank": 8,
-   "league_rank": 21,
+   "league_rank": 22,
    "streak": "W6",
    "l10": "8-1-1"
   }
