@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:09:29Z",
+ "updated": "2026-12-05T20:58:43Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -11,7 +11,7 @@
   "otl": 3,
   "pts": 35,
   "div_rank": 5,
-  "league_rank": 12,
+  "league_rank": 14,
   "streak": "L1",
   "l10": "6-4-0"
  },
@@ -82,7 +82,7 @@
    "otl": 3,
    "pts": 35,
    "div_rank": 5,
-   "league_rank": 12,
+   "league_rank": 14,
    "streak": "L1",
    "l10": "6-4-0"
   },
@@ -96,7 +96,7 @@
    "otl": 3,
    "pts": 33,
    "div_rank": 6,
-   "league_rank": 14,
+   "league_rank": 15,
    "streak": "W1",
    "l10": "6-3-1"
   },
