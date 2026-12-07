@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:44:34Z",
+ "updated": "2026-12-07T20:35:01Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -40,7 +40,7 @@
    "otl": 3,
    "pts": 41,
    "div_rank": 2,
-   "league_rank": 6,
+   "league_rank": 7,
    "streak": "W7",
    "l10": "8-1-1"
   },
@@ -104,29 +104,29 @@
    "abbrev": "WPG",
    "team": "Winnipeg Jets",
    "division": "Central",
-   "gp": 31,
+   "gp": 32,
    "w": 14,
-   "l": 12,
+   "l": 13,
    "otl": 5,
    "pts": 33,
    "div_rank": 7,
    "league_rank": 17,
-   "streak": "L1",
+   "streak": "L2",
    "l10": "4-4-2"
   },
   {
    "abbrev": "CHI",
    "team": "Chicago Blackhawks",
    "division": "Central",
-   "gp": 30,
+   "gp": 31,
    "w": 12,
-   "l": 16,
+   "l": 17,
    "otl": 2,
    "pts": 26,
    "div_rank": 8,
-   "league_rank": 26,
-   "streak": "L2",
-   "l10": "7-3-0"
+   "league_rank": 27,
+   "streak": "L3",
+   "l10": "6-4-0"
   }
  ],
  "games": [
