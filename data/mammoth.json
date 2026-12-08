@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:40:30Z",
+ "updated": "2026-12-08T06:39:50Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -68,7 +68,7 @@
    "otl": 7,
    "pts": 37,
    "div_rank": 4,
-   "league_rank": 10,
+   "league_rank": 11,
    "streak": "OT1",
    "l10": "4-4-2"
   },
@@ -124,7 +124,7 @@
    "otl": 2,
    "pts": 26,
    "div_rank": 8,
-   "league_rank": 27,
+   "league_rank": 28,
    "streak": "L3",
    "l10": "6-4-0"
   }
