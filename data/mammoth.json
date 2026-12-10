@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:09:54Z",
+ "updated": "2026-12-10T03:47:57Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -26,7 +26,7 @@
    "otl": 6,
    "pts": 48,
    "div_rank": 1,
-   "league_rank": 2,
+   "league_rank": 3,
    "streak": "L1",
    "l10": "5-3-2"
   },
@@ -48,14 +48,14 @@
    "abbrev": "DAL",
    "team": "Dallas Stars",
    "division": "Central",
-   "gp": 29,
-   "w": 18,
+   "gp": 30,
+   "w": 19,
    "l": 9,
    "otl": 2,
-   "pts": 38,
+   "pts": 40,
    "div_rank": 3,
-   "league_rank": 9,
-   "streak": "W1",
+   "league_rank": 8,
+   "streak": "W2",
    "l10": "7-3-0"
   },
   {
