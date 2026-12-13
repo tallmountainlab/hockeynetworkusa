@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:57:18Z",
+ "updated": "2026-12-13T08:22:53Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -62,14 +62,14 @@
    "abbrev": "NSH",
    "team": "Nashville Predators",
    "division": "Central",
-   "gp": 32,
-   "w": 16,
+   "gp": 33,
+   "w": 17,
    "l": 9,
    "otl": 7,
-   "pts": 39,
+   "pts": 41,
    "div_rank": 4,
    "league_rank": 10,
-   "streak": "W1",
+   "streak": "W2",
    "l10": "5-3-2"
   },
   {
