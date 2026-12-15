@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:54:03Z",
+ "updated": "2026-12-15T03:17:54Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -11,7 +11,7 @@
   "otl": 3,
   "pts": 39,
   "div_rank": 5,
-  "league_rank": 12,
+  "league_rank": 13,
   "streak": "W2",
   "l10": "6-4-0"
  },
@@ -40,7 +40,7 @@
    "otl": 3,
    "pts": 43,
    "div_rank": 2,
-   "league_rank": 7,
+   "league_rank": 8,
    "streak": "L2",
    "l10": "8-2-0"
   },
@@ -82,7 +82,7 @@
    "otl": 3,
    "pts": 39,
    "div_rank": 5,
-   "league_rank": 12,
+   "league_rank": 13,
    "streak": "W2",
    "l10": "6-4-0"
   },
@@ -709,7 +709,7 @@
    "opponent": "Colorado Avalanche",
    "opponent_abbrev": "COL",
    "venue": "Ball Arena",
-   "state": "scheduled"
+   "state": "live"
   },
   {
    "id": 2026020545,
