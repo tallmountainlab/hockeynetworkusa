@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15T03:17:54Z",
+ "updated": "2026-12-15T10:22:56Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
   "team": "Utah Mammoth",
   "division": "Central",
-  "gp": 34,
-  "w": 18,
+  "gp": 35,
+  "w": 19,
   "l": 13,
   "otl": 3,
-  "pts": 39,
+  "pts": 41,
   "div_rank": 5,
-  "league_rank": 13,
-  "streak": "W2",
-  "l10": "6-4-0"
+  "league_rank": 11,
+  "streak": "W3",
+  "l10": "7-3-0"
  },
  "division": [
   {
@@ -34,15 +34,15 @@
    "abbrev": "COL",
    "team": "Colorado Avalanche",
    "division": "Central",
-   "gp": 32,
+   "gp": 33,
    "w": 20,
    "l": 9,
-   "otl": 3,
-   "pts": 43,
+   "otl": 4,
+   "pts": 44,
    "div_rank": 2,
-   "league_rank": 8,
-   "streak": "L2",
-   "l10": "8-2-0"
+   "league_rank": 7,
+   "streak": "OT1",
+   "l10": "7-2-1"
   },
   {
    "abbrev": "DAL",
@@ -76,15 +76,15 @@
    "abbrev": "UTA",
    "team": "Utah Mammoth",
    "division": "Central",
-   "gp": 34,
-   "w": 18,
+   "gp": 35,
+   "w": 19,
    "l": 13,
    "otl": 3,
-   "pts": 39,
+   "pts": 41,
    "div_rank": 5,
-   "league_rank": 13,
-   "streak": "W2",
-   "l10": "6-4-0"
+   "league_rank": 11,
+   "streak": "W3",
+   "l10": "7-3-0"
   },
   {
    "abbrev": "STL",
@@ -709,7 +709,11 @@
    "opponent": "Colorado Avalanche",
    "opponent_abbrev": "COL",
    "venue": "Ball Arena",
-   "state": "live"
+   "state": "final",
+   "us": 3,
+   "them": 2,
+   "ending": "OT",
+   "result": "W"
   },
   {
    "id": 2026020545,
