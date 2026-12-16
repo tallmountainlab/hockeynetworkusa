@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:54:56Z",
+ "updated": "2026-12-16T02:50:30Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -96,7 +96,7 @@
    "otl": 3,
    "pts": 37,
    "div_rank": 6,
-   "league_rank": 15,
+   "league_rank": 16,
    "streak": "L3",
    "l10": "4-5-1"
   },
@@ -110,7 +110,7 @@
    "otl": 5,
    "pts": 37,
    "div_rank": 7,
-   "league_rank": 16,
+   "league_rank": 17,
    "streak": "L1",
    "l10": "4-5-1"
   },
@@ -724,7 +724,7 @@
    "opponent": "New York Islanders",
    "opponent_abbrev": "NYI",
    "venue": "Delta Center",
-   "state": "scheduled"
+   "state": "live"
   },
   {
    "id": 2026020558,
