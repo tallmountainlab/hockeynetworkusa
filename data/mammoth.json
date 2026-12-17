@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:17:37Z",
+ "updated": "2026-12-17T14:00:25Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -34,14 +34,14 @@
    "abbrev": "COL",
    "team": "Colorado Avalanche",
    "division": "Central",
-   "gp": 33,
-   "w": 20,
+   "gp": 34,
+   "w": 21,
    "l": 9,
    "otl": 4,
-   "pts": 44,
+   "pts": 46,
    "div_rank": 2,
-   "league_rank": 8,
-   "streak": "OT1",
+   "league_rank": 6,
+   "streak": "W1",
    "l10": "7-2-1"
   },
   {
