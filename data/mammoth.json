@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:16:31Z",
+ "updated": "2026-12-27T23:30:04Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -118,14 +118,14 @@
    "abbrev": "CHI",
    "team": "Chicago Blackhawks",
    "division": "Central",
-   "gp": 36,
-   "w": 13,
+   "gp": 37,
+   "w": 14,
    "l": 21,
    "otl": 2,
-   "pts": 28,
+   "pts": 30,
    "div_rank": 8,
    "league_rank": 31,
-   "streak": "L1",
+   "streak": "W1",
    "l10": "3-7-0"
   }
  ],
