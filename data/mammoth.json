@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:32:45Z",
+ "updated": "2026-12-28T23:04:31Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -20,14 +20,14 @@
    "abbrev": "MIN",
    "team": "Minnesota Wild",
    "division": "Central",
-   "gp": 40,
-   "w": 24,
+   "gp": 41,
+   "w": 25,
    "l": 9,
    "otl": 7,
-   "pts": 55,
+   "pts": 57,
    "div_rank": 1,
    "league_rank": 3,
-   "streak": "L2",
+   "streak": "W1",
    "l10": "5-4-1"
   },
   {
