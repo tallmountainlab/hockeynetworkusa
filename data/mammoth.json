@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:04:31Z",
+ "updated": "2026-12-29T02:51:18Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -10,8 +10,8 @@
   "l": 15,
   "otl": 5,
   "pts": 45,
-  "div_rank": 7,
-  "league_rank": 17,
+  "div_rank": 6,
+  "league_rank": 16,
   "streak": "L2",
   "l10": "4-4-2"
  },
@@ -87,20 +87,6 @@
    "l10": "5-4-1"
   },
   {
-   "abbrev": "WPG",
-   "team": "Winnipeg Jets",
-   "division": "Central",
-   "gp": 40,
-   "w": 20,
-   "l": 15,
-   "otl": 5,
-   "pts": 45,
-   "div_rank": 6,
-   "league_rank": 16,
-   "streak": "W2",
-   "l10": "6-4-0"
-  },
-  {
    "abbrev": "UTA",
    "team": "Utah Mammoth",
    "division": "Central",
@@ -109,10 +95,24 @@
    "l": 15,
    "otl": 5,
    "pts": 45,
-   "div_rank": 7,
-   "league_rank": 17,
+   "div_rank": 6,
+   "league_rank": 16,
    "streak": "L2",
    "l10": "4-4-2"
+  },
+  {
+   "abbrev": "WPG",
+   "team": "Winnipeg Jets",
+   "division": "Central",
+   "gp": 41,
+   "w": 20,
+   "l": 16,
+   "otl": 5,
+   "pts": 45,
+   "div_rank": 7,
+   "league_rank": 17,
+   "streak": "L1",
+   "l10": "6-4-0"
   },
   {
    "abbrev": "CHI",
