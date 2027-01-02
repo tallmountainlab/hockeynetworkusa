@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:35:57Z",
+ "updated": "2027-01-02T01:04:50Z",
  "season": "20262027",
  "record": {
   "abbrev": "UTA",
@@ -31,6 +31,20 @@
    "l10": "5-4-1"
   },
   {
+   "abbrev": "NSH",
+   "team": "Nashville Predators",
+   "division": "Central",
+   "gp": 41,
+   "w": 22,
+   "l": 10,
+   "otl": 9,
+   "pts": 53,
+   "div_rank": 2,
+   "league_rank": 7,
+   "streak": "W2",
+   "l10": "7-1-2"
+  },
+  {
    "abbrev": "COL",
    "team": "Colorado Avalanche",
    "division": "Central",
@@ -39,24 +53,10 @@
    "l": 11,
    "otl": 5,
    "pts": 51,
-   "div_rank": 2,
-   "league_rank": 8,
-   "streak": "L1",
-   "l10": "4-4-2"
-  },
-  {
-   "abbrev": "NSH",
-   "team": "Nashville Predators",
-   "division": "Central",
-   "gp": 40,
-   "w": 21,
-   "l": 10,
-   "otl": 9,
-   "pts": 51,
    "div_rank": 3,
    "league_rank": 9,
-   "streak": "W1",
-   "l10": "6-2-2"
+   "streak": "L1",
+   "l10": "4-4-2"
   },
   {
    "abbrev": "UTA",
@@ -118,15 +118,15 @@
    "abbrev": "CHI",
    "team": "Chicago Blackhawks",
    "division": "Central",
-   "gp": 38,
-   "w": 14,
+   "gp": 39,
+   "w": 15,
    "l": 22,
    "otl": 2,
-   "pts": 30,
+   "pts": 32,
    "div_rank": 8,
    "league_rank": 31,
-   "streak": "L1",
-   "l10": "2-8-0"
+   "streak": "W1",
+   "l10": "3-7-0"
   }
  ],
  "games": [
